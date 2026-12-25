@@ -1,3 +1,3 @@
 <?php
 
-echo "Hi Hello All World this My Website Test Page for App Service Version 4.0";
+echo "Hi Hello All this My Website Test Page for App Service Version 5.0";
